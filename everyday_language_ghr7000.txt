@@ -4474,3 +4474,16 @@ n. (Joule)人名；(英)焦耳
 1. [技术] In physics, a joule is a unit of energy or work. 焦耳
 
 <<=== 2026-11-30 ===>>
+========================================================================
+>>> interpretation
+------------------------------------------------------------------------
+interpretation    [美 ɪn'tɝprɪ'teʃən / 英 ɪntɜːprɪ'teɪʃ(ə)n]
+n. 解释；翻译；演出
+CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (N-VAR) An interpretation of something is an opinion about what it means. 解释
+   ≫   Professor Wolfgang gives the data a very different interpretation.  沃尔夫冈教授对数据作出很不一样的解释。
+2. (N-COUNT) A performer's interpretation of something such as a piece of music or a role in a play is the particular way in which they choose to perform it. 演奏; 表演
+   ≫   ...a pianist celebrated for his interpretation of Chopin.  …一位以演奏萧邦作品而闻名的钢琴家。
+
+<<=== 2026-12-01 ===>>
