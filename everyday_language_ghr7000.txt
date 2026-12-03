@@ -4507,3 +4507,63 @@ TEM4
 1. [非正式] A hippo is a hippopotamus. 河马
 
 <<=== 2026-12-02 ===>>
+========================================================================
+>>> budget
+------------------------------------------------------------------------
+budget    [美 'bʌdʒɪt / 英 'bʌdʒɪt]
+n. 预算，预算费
+vt. 安排，预定；把…编入预算
+vi. 编预算，做预算
+adj. 廉价的
+CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. [商业] Your budget is the amount of money that you have available to spend. The budget for something is the amount of money that a person, organization, or country has available to spend on it. 预算
+   ≫   She will design a fantastic new kitchen for you – and all within your budget.  她将为你设计一个崭新的漂亮厨房–所有的花费都将在你的预算之内。
+   ≫   Someone had furnished the place on a tight budget.  有人用不多的钱把那个地方布置了一下。
+2. [商业] The budget of an organization or country is its financial situation, considered as the difference between the money it receives and the money it spends. (机构、政府等的) 财政收支状况
+   ≫   The hospital obviously needs to balance the budget each year.  该医院显然每年都需要平衡其财务收支。
+3. (V-T/V-I) If you budget certain amounts of money for particular things, you decide that you can afford to spend those amounts on those things. 安排开支; 编制预算
+   ≫   The company has budgeted $10 million for advertising.  公司已经安排了1千万美元的广告预算。
+   ≫   The film is only budgeted at $10 million.  这部电影的预算只有1千万美元。
+   ≫   I'm learning how to budget.  我正在学习怎样编制预算。
+4. (N-UNCOUNT) budgeting 预算
+   ≫   We have continued to exercise caution in our budgeting for the current year.  在今年的预算方面，我们继续小心谨慎。
+5. [ADJ n] Budget is used in advertising to suggest that something is being sold cheaply. 价格低廉的
+   ≫   Cheap flights are available from budget travel agents from $240.  起价$240的廉价机票可从一些经济旅行社那里买到。
+
+========================================================================
+>>> nohup
+------------------------------------------------------------------------
+Not found :(
+
+========================================================================
+>>> hup
+------------------------------------------------------------------------
+hup    [美 hʌp / 英 hʌp]
+int. 行进时为使步伐一致的吆喝声
+n. （Hup）（美、马、荷）合（人名）
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+≫   Aim To evaluate the efficacy and safety of tablet huperzine - a (hup) in patients with benign senescent forgetfulness. 目的评估石杉碱甲片治疗良性衰老性遗忘症的疗效及其安全性。
+≫   Conclusion Hup is an ideal drug for symptomatic treatment of patients with benign senescent forgetfulness. 结论石杉碱甲片是治疗良性衰老性遗忘症的理想药物。
+≫   Results Free drugs could be effectively separated from the Hup ASLN by ultrafiltration. The average entrapment efficiency of three batches of Hup ASLN was 57.63%, with the recovery of 98.09%. 结果超滤法能有效地将石杉碱甲固体脂质纳米粒与游离石杉碱甲分离，回收率为98.09%，测得3批样品的平均包封率为57.63%。
+
+========================================================================
+>>> mnemonic
+------------------------------------------------------------------------
+mnemonic    [美 nɪ'mɑnɪk / 英 nɪ'mɒnɪk]
+adj. 记忆的；助记的；记忆术的
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. [oft N n] A mnemonic is a word, short poem, or sentence that is intended to help you remember things such as scientific rules or spelling rules. For example, "i before e, except after c" is a mnemonic to help people remember how to spell words like "believe" and "receive." 助记符号; 助记口诀
+   ≫   ...mnemonic devices.  ...助记工具。
+
+========================================================================
+>>> Herschel
+------------------------------------------------------------------------
+herschel
+n. 天王星
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+≫   Uranus itself was discovered by Sir John Herschel in England in the year 1781. 天王星本身是英国的亨利•赫歇尔（John Herschel）于1781年发现的。
+≫   On August 28, 1789, the first night of its operation, Herschel pointed it at Saturn and discovered one of its moons. 1789年8月28日夜里，望远镜第一次使用，赫歇尔将它对准土星，发现了土星的一颗卫星。
+≫   The media day is organized in connection with the Herschel First Results Symposium taking place this week at ESTEC and the theme is Revealing the Hidden Side of Star Formation. 与媒体日安排相关的赫歇尔首例成果讨论会也将在欧洲空间探索和技术中心举行，其主题是揭示恒星形成的不为人知的一面。
+
+<<=== 2026-12-03 ===>>
