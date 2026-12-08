@@ -4754,3 +4754,58 @@ CET6 TEM4
    ≫   "I'll call for you at ten," she said decisively.  “我10点来接你，”她果断地说。
 
 <<=== 2026-12-07 ===>>
+========================================================================
+>>> steady
+------------------------------------------------------------------------
+steady    [美 'stɛdi / 英 'stedɪ]
+adj. 稳定的；不变的；沉着的
+vi. 稳固
+vt. 使稳定；稳固；使坚定
+adv. 稳定地；稳固地
+n. 关系固定的情侣；固定支架
+CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (ADJ) A steady situation continues or develops gradually without any interruptions and is not likely to change quickly. 稳定的
+   ≫   Despite the steady progress of building work, the campaign against it is still going strong.  尽管建筑工程稳步进行，反工运动却仍然高涨。
+   ≫   The improvement in standards has been steady and persistent, but has attracted little comment from educationalists.  虽然标准在持续稳步提高，但教育者并未对此有何评论。
+2. [ADV with v] steadily 稳定地
+   ≫   Relax as much as possible and keep breathing steadily.  尽量放松，保持呼吸平稳。
+3. (ADJ) If an object is steady, it is firm and does not shake or move around. 平稳的
+   ≫   Get as close to the subject as you can and hold the camera steady.  尽可能靠近对象，拿稳相机。
+4. (ADJ) If you look at someone or speak to them in a steady way, you look or speak in a calm, controlled way. 镇定的
+   ≫   "Well, go on," said Camilla, her voice fairly steady.  “嗯，继续吧。”卡米拉说道，声音相当镇定。
+5. [ADV after v] steadily 镇定地
+   ≫   He moved back a little and stared steadily at Elaine.  他往后退了点，镇定地盯着依莱恩。
+6. (ADJ) If you describe a person as steady, you mean that they are sensible and reliable. 可靠的
+   ≫   He was firm and steady unlike other men she knew.  他坚定、可靠，和她所认识的其他男人不同。
+7. (V-T/V-I) If you steady something or if it steadies, it stops shaking or moving around. 使平稳; 平稳
+   ≫   Two men were on the bridge-deck, steadying a ladder.  两人站在船桥甲板上，扶稳一个梯子。
+8. (V-T) If you steady yourself, you control your voice or expression, so that people will think that you are calm and not nervous. 使镇定
+   ≫   Somehow she steadied herself and murmured, "Have you got a cigarette?"  她设法使自己镇定下来，并低声问道,“你有香烟吗？”
+
+========================================================================
+>>> felony
+------------------------------------------------------------------------
+felony    [美 'fɛləni / 英 'felənɪ]
+n. 重罪
+TEM8
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. [法律] In countries where the legal system distinguishes between very serious crimes and less serious ones, a felony is a very serious crime such as armed robbery. 重罪
+   ≫   He pleaded guilty to six felonies.  他承认犯了6项重罪。
+
+========================================================================
+>>> criminal
+------------------------------------------------------------------------
+criminal    [美 ˈkrɪmɪn(ə)l / 英 ˈkrɪmɪn(ə)l]
+n. 罪犯
+adj. 犯法的，犯罪的；刑事的；应受责备的，可耻的；罪犯的，犯人的；<非正式>（行为或情形）令人遗憾的，令人震惊的
+★★★★ CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (N-COUNT) A criminal is a person who has committed a crime. 罪犯
+   ≫   A group of gunmen attacked a prison and set free nine criminals.  一伙持枪歹徒袭击了一所监狱并放走了9名罪犯。
+2. (ADJ) Criminal means connected with crime. 犯罪的; 刑事的
+   ≫   Her husband faces various criminal charges.  她丈夫面临多项刑事的指控。
+3. (ADJ) If you describe an action as criminal, you think it is very wrong or a serious mistake. 严重错误的 [表不满]
+   ≫   He said a full-scale dispute involving strikes would be criminal.  他说一个卷入罢工的全面抗争将是极其错误的。
+
+<<=== 2026-12-08 ===>>
