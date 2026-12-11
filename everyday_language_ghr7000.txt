@@ -4890,3 +4890,79 @@ n. 勘误表，正误表（erratum 的复数）
 1. (N) → the plural of erratum
 
 <<=== 2026-12-10 ===>>
+========================================================================
+>>> provenance
+------------------------------------------------------------------------
+provenance    [美 'prɑvənəns / 英 'prɒv(ə)nəns]
+n. 出处，起源
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. [usu with poss] The provenance of something is the place that it comes from or that it originally came from. 出处
+   ≫   Kato was fully aware of the provenance of these treasures.  卡托对这些珍宝的出处全都了如指掌。
+
+========================================================================
+>>> gemini
+------------------------------------------------------------------------
+gemini    ['dʒemənai]
+n. 双生子；双胎
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (N-UNCOUNT) Gemini is one of the twelve signs of the zodiac. Its symbol is a pair of twins. People who are born approximately between May 21st and June 20th come under this sign. 双子座
+2. (N-COUNT) A Gemini is a person whose sign of the zodiac is Gemini. 双子座的人
+
+========================================================================
+>>> weave
+------------------------------------------------------------------------
+weave    [英 wiːv / 美 wiv]
+vt. 编织；编排；使迂回前进
+vi. 纺织；编成；迂回行进
+n. 织物；织法；编织式样
+CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (V-T/V-I) If you weave cloth or a carpet, you make it by crossing threads over and under each other using a frame or machine called a loom. 织
+   ≫   They would spin and weave cloth, cook and attend to the domestic side of life.  他们纺纱、织布、做饭，还料理家务。
+   ≫   She sat at her loom and continued to weave.  她坐在织布机前，继续织布。
+2. (ADJ) woven 编织的
+   ≫   ...woven cotton fabrics.  …棉织物。
+3. (V-T) If you weave something such as a basket, you make it by crossing long plant stems or fibers over and under each other. 编织 (篮子等)
+   ≫   Jenny weaves baskets from willow she grows herself.  珍妮用自己栽种的柳树的枝条编织篮子。
+4. (ADJ) woven 编织的
+   ≫   The floors are covered with woven straw mats.  地板上铺着用草编织的垫子。
+5. (V-T/V-I) If you weave your way somewhere, you move between and around things as you go there. 迂回行进
+   ≫   The cars then weaved in and out of traffic at top speed.  汽车然后在车流中高速穿梭前进。
+   ≫   He weaved around the tables to where she sat with Bob.  他在桌子间穿梭走动，来到她和鲍勃坐的地方。
+
+========================================================================
+>>> wave
+------------------------------------------------------------------------
+wave    [美 wev / 英 weɪv]
+vi. 波动；起伏；挥手示意；摇动；呈波形
+vt. 卷（烫）发；向…挥手示意；使成波浪形
+n. 波动；波浪；高潮；挥手示意；卷曲
+CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (V-T/V-I) If you wave or wave your hand, you move your hand from side to side in the air, usually in order to say hello or goodbye to someone. 挥 (手以示意)
+   ≫   Jessica caught sight of Lois and waved to her.  杰茜卡看到洛伊丝，向她挥了挥手。
+   ≫   He grinned, waved, and said, "Hi!"  他咧嘴笑笑，挥挥手，说道：“嗨！”
+2. (N-COUNT) Wave is also a noun. 挥 (手)
+   ≫   Steve stopped him with a wave of the hand.  史蒂夫把手一挥，制止了他。
+3. (V-T) If you wave someone away or wave them on, you make a movement with your hand to indicate that they should move in a particular direction. 挥手 (示意某人离开、前进等)
+   ≫   Leshka waved him away with a show of irritation.  廖什卡生气地挥手示意他离开。
+   ≫   He waited for a policeman to stop the traffic and wave the people on.  他等着一位警察来让车辆停下，挥手让众人前行。
+4. (V-T) If you wave something, you hold it up and move it rapidly from side to side. 挥舞
+   ≫   Hospital staff were outside to welcome him, waving flags and applauding.  医院工作人员在院外迎接他，一边挥舞旗帜一边鼓掌。
+5. (V-I) If something waves, it moves gently from side to side or up and down. 飘扬; 摆动
+   ≫   ...grass and flowers waving in the wind.  …随风摆动的花草。
+6. (N-COUNT) A wave is a raised mass of water on the surface of water, especially the sea, which is caused by the wind or by tides making the surface of the water rise and fall. 波浪; (尤指) 海浪
+   ≫   ...the sound of the waves breaking on the shore.  …波浪拍打海岸的声响。
+7. (N-COUNT) If someone's hair has waves, it curves slightly instead of being straight. (头发的) 波浪卷; 鬈曲
+   ≫   Her blue eyes shone and caught the light, and so did the platinum waves in her hair.  她蓝色的眼睛闪闪发光，白金色的波浪发卷也闪闪发光。
+8. (N-COUNT) A wave is a sudden increase in heat or energy that spreads out from an earthquake or explosion. (地震、爆炸的) 冲击波
+   ≫   The shock waves of the earthquake were felt in Teheran.  在德黑兰感觉到了地震的震波。
+9. (N-COUNT) Waves are the form in which things such as sound, light, and radio signals travel. (光、声、无线电等的) 波
+   ≫   Regular repeating actions such as sound waves, light waves, or radio waves have a certain frequency, or number of waves per second.  有规律的重复活动如声波、光波、无线电波都有一个特定的频率，或者说是每秒的波动次数。
+10. (N-COUNT) If you refer to a wave of a particular feeling, you mean that it increases quickly and becomes very intense, and then often decreases again. (情绪的) 波动
+   ≫   She felt a wave of panic, but forced herself to leave the room calmly.  她感到一阵惊慌，但是强迫自己镇静地离开了房间。
+11. (N-COUNT) A wave is a sudden increase in a particular activity or type of behaviour, especially an undesirable or unpleasant one. (活动或行为的) 突然爆发; 浪潮
+   ≫   ...the current wave of violence.  …当前的暴力浪潮。
+12. → see also ,
+
+<<=== 2026-12-11 ===>>
