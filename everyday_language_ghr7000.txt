@@ -4979,3 +4979,31 @@ CET6+ TEM4
 <<=== 2026-12-14 ===>>
 <<=== 2026-12-15 ===>>
 <<=== 2026-12-16 ===>>
+========================================================================
+>>> secret
+------------------------------------------------------------------------
+secret    [美 'sikrɪt / 英 'siːkrɪt]
+n. 秘密；秘诀；机密
+adj. 秘密的；机密的
+n. (Secret)人名；(法)塞克雷
+CET4 TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (ADJ) If something is secret, it is known about by only a small number of people, and is not told or shown to anyone else. 秘密的; 保密的
+   ≫   Soldiers have been training at a secret location.  士兵们一直在一个秘密的地方训练。
+2. → see also
+3. (ADV) secretly 秘密地
+   ≫   He wore a hidden microphone to secretly tape-record conversations.  他戴了一个窃听器秘密录下了谈话。
+4. (N-COUNT) A secret is a fact that is known by only a small number of people, and is not told to anyone else. 秘密
+   ≫   I think he enjoyed keeping our love a secret.  我想他喜欢对我们的恋情保密。
+5. (N-SING) If you say that a particular way of doing things is the secret of achieving something, you mean that it is the best or only way to achieve it. 秘诀
+   ≫   The secret of success is honesty and fair dealing.  成功的秘诀是诚实和公平交易。
+6. (N-COUNT) Something's secrets are the things about it which have never been fully explained. 奥秘
+   ≫   We have an opportunity now to really unlock the secrets of the universe.  我们现在有机会真正揭开宇宙的奥秘。
+7. (PHRASE) If you do something in secret, you do it without anyone else knowing. 秘密地
+   ≫   Dan found out that I had been meeting my ex-boyfriend in secret.  丹发现了我一直和前男友秘密见面。
+8. (PHRASE) If you say that someone can keep a secret, you mean that they can be trusted not to tell other people a secret that you have told them. 保守秘密
+   ≫   Tom was utterly indiscreet, and could never keep a secret.  汤姆言行完全不慎重，从来守不住秘密。
+9. (PHRASE) If you make no secret of something, you tell others about it openly and clearly. 不保密
+   ≫   His wife made no secret of her hatred for the formal occasions.  他的妻子不隐瞒她对正式场合的厌恶。
+
+<<=== 2026-12-17 ===>>
