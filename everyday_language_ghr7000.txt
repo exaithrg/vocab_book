@@ -5007,3 +5007,32 @@ CET4 TEM4
    ≫   His wife made no secret of her hatred for the formal occasions.  他的妻子不隐瞒她对正式场合的厌恶。
 
 <<=== 2026-12-17 ===>>
+========================================================================
+>>> comparatioin
+------------------------------------------------------------------------
+Not found :(
+
+========================================================================
+>>> generalization
+------------------------------------------------------------------------
+generalization    [美 ,dʒɛnrələ'zeʃən / 英 ,dʒenrələ'zeɪʃən]
+n. 概括；普遍化；一般化
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (N-VAR) A generalization is a statement that seems to be true in most situations or for most people, but that may not be completely true in all cases. 概括
+   ≫   He is making sweeping generalizations to get his point across.  他正在进行全盘概括，好让人理解他的观点。
+
+========================================================================
+>>> audit
+------------------------------------------------------------------------
+audit    [美 'ɔdɪt / 英 'ɔːdɪt]
+vi. 审计；[审计] 查账
+n. 审计；[审计] 查账
+vt. （美）旁听
+CET6+ TEM4
+⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺⸺
+1. (V-T) When an accountant audits an organization's accounts, he or she examines the accounts officially in order to make sure that they have been done correctly. 审计
+   ≫   Each year they audit our accounts and certify them as being true and fair.  每年他们都会审核我们的账目，以证明其准确合理。
+2. (N-COUNT) Audit is also a noun. 审计
+   ≫   The bank first learned of the problem when it carried out an internal audit.  银行是在进行内部审计时最先得知这个问题的。
+
+<<=== 2026-12-22 ===>>
